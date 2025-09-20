@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>کارت ویزیت</title>
+</head>
+<body>
+  <h1>علی رضایی</h1>
+  <p>📞 0912xxxxxxx</p>
+  <p>📧 example@gmail.com</p>
+  <p>🌐 <a href="https://instagram.com/username">اینستاگرام</a></p>
+</body>
+</html>
